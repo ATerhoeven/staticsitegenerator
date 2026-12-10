@@ -16,7 +16,7 @@ class HTMLNode():
         else:
             html_string = ""
             for key in self.props:
-                html_string += " " + f"{key}={self.props}"
+                html_string += " " + f"{key}={self.props[key]}"
             
             return html_string
 
